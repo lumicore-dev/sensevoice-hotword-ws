@@ -1,0 +1,31 @@
+# SenseVoice Hotword WebSocket ASR Server 配置
+
+# WebSocket 服务绑定地址
+host: "0.0.0.0"
+
+# WebSocket 服务端口
+port: 8765
+
+# 模型目录路径（ONNX 热词增强版 SenseVoiceSmall）
+# 可以从 https://modelscope.cn/models/dengcunqin/SenseVoiceSmall_hotword 下载
+# 或通过 ./download_model.sh 自动下载
+model_dir: "./models/SenseVoiceSmall_hotword"
+
+# ONNX 设备 ID (-1 = CPU, 0 = 第一张 GPU)
+device_id: "-1"
+
+# 是否使用量化模型（需先导出 model_quant.onnx）
+quantize: false
+
+# VAD 语音检测阈值 (0.0 ~ 1.0，默认 0.5)
+vad_threshold: 0.5
+
+# VAD 静音结束等待时间 (毫秒)
+vad_grace_period_ms: 600
+
+# 热词打分权重 (0.0 ~ 2.0，默认 1.0)
+# 值越高，热词越容易被激活。过高可能导致误激活。
+hotwords_score: 1.0
+
+# 调试模式
+debug: false

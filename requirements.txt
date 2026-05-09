@@ -1,0 +1,17 @@
+# SenseVoice Hotword WebSocket ASR Server 依赖
+
+# ASR 推理
+funasr-onnx>=0.1.0
+
+# WebSocket 服务
+websockets>=10.0
+
+# VAD 语音端点检测
+silero-vad>=4.0.0
+
+# 音频处理
+numpy>=1.20.0
+librosa>=0.9.0
+
+# 模型下载（可选）
+# modelscope>=1.0.0
